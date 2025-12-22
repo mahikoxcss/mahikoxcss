@@ -65,6 +65,7 @@ def optimize_system(target="reality", system="life.exe"):
 <div align="center">
 
 ### SYSTEM STATUS
+
 ```
 [████████████████░░░░] 80% INITIALIZED
 ```
@@ -77,7 +78,9 @@ def optimize_system(target="reality", system="life.exe"):
 ---
 
 ## ⬡ OPERATIONAL LOGS
+
 ```console
+
 $ whoami
 > nameless_architect
 
@@ -88,11 +91,14 @@ $ cat /var/log/principles.txt
 
 $ sudo access --global-impact
 > Permission granted. Building in silence.
+
 ```
+
 
 ---
 
 <div align="center">
+    
 ```
 ╔═══════════════════════════════════════════════════════════╗
 ║  "The person who controls the system doesn't need to be   ║
@@ -101,6 +107,7 @@ $ sudo access --global-impact
 ```
 
 **⬙** [CONTACT PROTOCOL UNAVAILABLE] **⬙**
+
 ```
 END TRANSMISSION :: OPERATOR 511 SIGNING OFF
 ```
